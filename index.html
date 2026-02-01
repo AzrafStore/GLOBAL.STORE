@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalStore | Katalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GLOBAL<span>STORE</span></div>
+        <div style="font-weight: 600;">🛒 Item: <span id="cart-count">0</span></div>
+    </header>
+
+    <section class="hero">
+        <div class="promo-box">
+            <h1 id="headline">DISKON HINGGA 50%</h1>
+            <p id="subline">Promo Terbatas Awal Tahun 2026</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <h2 style="text-align: center; margin-top: 30px; font-size: 2rem;">Katalog Produk</h2>
+        <div class="grid-katalog" id="display-produk">
+            </div>
+    </div>
+
+    <div id="cart-panel" style="display: none;">
+        <div style="margin-top: 15px;">
+    <input type="text" id="coupon-input" placeholder="Kode Kupon (Contoh: PROMO2026)" 
+           style="width: 70%; padding: 8px; border: 1px solid #ddd; border-radius: 5px;">
+    <button onclick="pakaiKupon()" 
+            style="width: 25%; padding: 8px; background: #1a1a1a; color: white; border: none; border-radius: 5px; cursor: pointer;">
+        Cek
+    </button>
+    <p id="coupon-message" style="font-size: 0.7rem; margin-top: 5px; color: #e74c3c;"></p>
+</div>
+        <h3>Keranjang Belanja</h3>
+        <hr style="margin: 10px 0;">
+        <div id="cart-items-display"></div>
+        <hr style="margin: 10px 0;">
+        <div style="display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 15px;">
+            <span>Total:</span>
+            <span id="total-harga">Rp 0</span>
+        </div>
+        <button onclick="kirimKeWA()" style="background: #25d366; color: white; border: none; width: 100%; padding: 10px; border-radius: 8px; cursor: pointer; font-weight: bold;">
+            Pesan via WhatsApp
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+    <section class="features">
+    <div class="feature-item">
+        <span>🚚</span>
+        <h4>Pengiriman Cepat</h4>
+        <p>Pesanan dikirim di hari yang sama.</p>
+    </div>
+    <div class="feature-item">
+        <span>💎</span>
+        <h4>Kualitas Premium</h4>
+        <p>Bahan pilihan dan tidak mudah putus.</p>
+    </div>
+    <div class="feature-item">
+        <span>🛡️</span>
+        <h4>Garansi Resmi</h4>
+        <p>Uang kembali jika barang rusak/salah.</p>
+    </div>
+</section>
+
+<section class="testimoni">
+    <h2>Ulasan Pelanggan</h2>
+    <div class="grid-testi">
+        <div class="testi-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Strap-nya cantik banget, cocok sama warna iPhone aku. Pengiriman cuma sehari sampai!"</p>
+            <h5>- Sarah, Jakarta</h5>
+        </div>
+        <div class="testi-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Bahannya kuat dan manik-maniknya mewah. Gak nyesel beli di GlobalStore."</p>
+            <h5>- Budi, Surabaya</h5>
+        </div>
+        <div class="testi-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>"Adminnya fast respon, minta custom warna langsung dibuatin. Top banget!"</p>
+            <h5>- Linda, Bali</h5>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-content">
+        <div class="logo">GLOBAL<span>STORE</span></div>
+        <p>Aksesoris Handphone Berkualitas & Trend 2026</p>
+        <div class="socials">
+            <span>Instagram</span> • <span>TikTok</span> • <span>WhatsApp</span>
+        </div>
+    </div>
+    <div class="copyright">
+        &copy; 2026 GlobalStore Indonesia. All Rights Reserved.
+    </div>
+</footer>
+<a href="https://wa.me/6285604287420" class="fab-wa" target="_blank">
+    <i>💬</i>
+</a>
+
+<section class="container" style="text-align: left;">
+    <h2 style="text-align: center;">Tanya Jawab (FAQ)</h2>
+    <div style="margin-top: 20px;">
+        <details style="padding: 10px; border-bottom: 1px solid #eee; cursor: pointer;">
+            <summary><b>Apakah strap-nya kuat?</b></summary>
+            <p style="padding-top: 10px; color: #666;">Sangat kuat! Kami menggunakan tali senar berkualitas tinggi yang tidak mudah putus.</p>
+        </details>
+        <details style="padding: 10px; border-bottom: 1px solid #eee; cursor: pointer;">
+            <summary><b>Bisa request warna?</b></summary>
+            <p style="padding-top: 10px; color: #666;">Bisa banget. Hubungi admin via WhatsApp untuk custom warna sesuai keinginanmu.</p>
+        </details>
+    </div>
+</section>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<a href="https://wa.me/6285604287420" class="fab-wa" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+    <span class="tooltip-wa">Chat Admin</span>
+</a>
+</body>
+</html>

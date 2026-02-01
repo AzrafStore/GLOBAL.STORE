@@ -1,0 +1,377 @@
+/* CSS UNTUK TAMPILAN MEWAH & RESPONSIF */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background: #f8f9fa; 
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: white; 
+    padding: 15px 8%; 
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000;
+}
+
+.logo { 
+    font-weight: 800; 
+    font-size: 1.5rem; 
+    letter-spacing: 1px;
+}
+
+.logo span { 
+    color: #25d366; 
+}
+
+/* 1. Mengubah Background Seluruh Halaman */
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    /* Menggunakan link foto dari Klikpajak sebagai background utama */
+    background: url('https://klikpajak.id/wp-content/uploads/2020/07/Perusahaan-Terbuka.jpg') no-repeat center center fixed; 
+    background-size: cover; 
+    padding-bottom: 100px; 
+}
+
+/* PERBAIKAN KHUSUS AREA BANNER (HERO) */
+.hero {
+    height: 400px;
+    background-color: #1a1a1a;
+    
+    /* MENGUNCI GAMBAR DI DALAM KOTAK */
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                      url('https://klikpajak.id/wp-content/uploads/2020/07/Perusahaan-Terbuka.jpg');
+    
+    /* Setel ke scroll agar gambar tetap di dalam kotaknya */
+    background-attachment: scroll; 
+    
+    /* Memastikan gambar memenuhi kotak tanpa pecah */
+    background-size: cover; 
+    
+    /* Gambar tetap di tengah kotak */
+    background-position: center center; 
+    background-repeat: no-repeat;
+    
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    text-align: center;
+    
+    /* Memastikan tidak ada bagian gambar yang 'tumpah' ke area lain */
+    overflow: hidden; 
+    position: relative;
+}
+
+/* Pastikan Body tetap bersih tanpa gambar latar belakang yang mengganggu */
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    background: #fdfdfd; 
+    margin: 0;
+    padding-bottom: 50px; 
+}
+
+/* 3. Penyesuaian agar Konten tidak 'balapan' dengan background */
+.container, .testimoni, .features {
+    background: rgba(255, 255, 255, 0.9); /* Putih bersih sedikit transparan */
+    margin: 40px 8%;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Tambahan: Agar header tetap solid saat di-scroll */
+header {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px); /* Efek kaca kekinian */
+}
+
+.promo-box {
+    background: white; 
+    padding: 30px;
+    border-radius: 15px; 
+    color: #1a1a1a; 
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* KATALOG */
+/* PERBAIKAN GRID KATALOG AGAR TIDAK TERLALU PANJANG */
+.grid-katalog {
+    display: grid;
+    /* Mengunci tampilan menjadi 2 kolom (atau 3-4 di layar lebar) agar tidak meluber */
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px; /* Jarak antar kotak produk agar lebih rapat dan rapi */
+    padding: 20px 5%;
+    /* Membatasi area agar tetap rapi */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Responsif: Jika dibuka di PC yang sangat lebar, bisa jadi 4 kolom tapi tetap pendek */
+@media (min-width: 768px) {
+    .grid-katalog {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Ukuran Card diperkecil sedikit supaya muat 2 baris dengan cantik */
+.card {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 140px; /* Tinggi gambar dikurangi sedikit agar ringkas */
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    font-size: 0.9rem; /* Ukuran teks judul diperkecil */
+    margin: 10px 0 5px;
+}
+
+.price {
+    font-size: 1rem;
+    color: #25d366;
+    margin-bottom: 10px;
+}
+
+.card {
+    background: white; 
+    padding: 20px; 
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05); 
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover { 
+    transform: translateY(-10px); 
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.card img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: contain; 
+    margin-bottom: 15px;
+}
+
+.price { 
+    color: #2ecc71; 
+    font-weight: bold; 
+    margin: 10px 0; 
+    font-size: 1.25rem; 
+}
+
+.btn-buy {
+    background: #1a1a1a; 
+    color: white; 
+    border: none; 
+    padding: 12px;
+    width: 100%; 
+    border-radius: 10px; 
+    cursor: pointer; 
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-buy:hover { 
+    background: #25d366; 
+}
+
+/* STYLE KERANJANG MELAYANG */
+#cart-panel {
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px; 
+    width: 320px;
+    max-height: 80vh; /* Agar tidak melebihi tinggi layar */
+    overflow-y: auto; /* Scroll jika item banyak */
+    background: white; 
+    padding: 20px; 
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2); 
+    z-index: 2000; 
+    border: 1px solid #eee;
+}
+/* TAMBAHAN STYLE UNTUK FITUR & TESTIMONI */
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 8%;
+    background: #fff;
+    text-align: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature-item span {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.testimoni h2 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.stars {
+    color: #f1c40f; /* Warna kuning emas untuk bintang */
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.testi-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: left; /* Biar lebih formal seperti ulasan e-commerce */
+    border: 1px solid #eee;
+}
+
+.testi-card p {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.testi-card h5 {
+    color: #25d366; /* Nama pembeli pakai warna hijau branding kamu */
+    font-weight: bold;
+}
+
+footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 50px 8% 20px;
+    text-align: center;
+}
+
+.footer-content p {
+    margin: 15px 0;
+    opacity: 0.7;
+}
+
+.socials {
+    margin-bottom: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    opacity: 0.5;
+}
+/* Tombol WA Melayang */
+.fab-wa {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    left: 20px; /* Di kiri karena keranjang sudah di kanan */
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+/* TOMBOL WA MELAYANG NYATA */
+.fab-wa {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 30px;
+    left: 30px; /* Posisi di kiri bawah */
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px; /* Ukuran ikon */
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    animation: pulse-wa 2s infinite; /* Efek berdenyut */
+}
+
+/* Efek Hover (Saat kursor di atas tombol) */
+.fab-wa:hover {
+    transform: scale(1.1);
+    background-color: #20ba5a;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Animasi Pulse */
+@keyframes pulse-wa {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Label Tulisan "Chat Admin" yang muncul otomatis */
+.tooltip-wa {
+    position: absolute;
+    left: 70px;
+    background: #333;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+}
+
+.fab-wa:hover .tooltip-wa {
+    opacity: 1;
+}
+
+/* Badge Stok Terbatas */
+.stock-alert {
+    font-size: 0.75rem;
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: block;
+}
